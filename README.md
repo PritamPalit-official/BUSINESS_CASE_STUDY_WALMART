@@ -21,6 +21,8 @@
 
 *A comprehensive customer spending analysis leveraging transactional data to uncover purchasing behavior patterns and derive data-driven business strategies for Walmart.*
 
+
+**Live Streamlit App:** [https://pritampalit-official-business-case-study-walmart-app-xyxnzo.streamlit.app/](https://pritampalit-official-business-case-study-walmart-app-xyxnzo.streamlit.app/)
 </div>
 
 ---
