@@ -64,7 +64,7 @@ st.markdown("""
         margin-top: 5px;
     }
 </style>
-""", unsafe_allowed_html=True)
+""", unsafe_allow_html=True)
 
 # Data Loading (Cached for performance)
 @st.cache_data
@@ -137,8 +137,8 @@ df_filtered = df_filtered[
 ]
 
 # Page Header
-st.markdown("<div class='main-header'>🏬 Walmart Customer Spend Analyzer</div>", unsafe_allowed_html=True)
-st.markdown("<div class='accent-header'>Black Friday Customer Transaction Insights & CLT Sampling Simulators</div>", unsafe_allowed_html=True)
+st.markdown("<div class='main-header'>🏬 Walmart Customer Spend Analyzer</div>", unsafe_allow_html=True)
+st.markdown("<div class='accent-header'>Black Friday Customer Transaction Insights & CLT Sampling Simulators</div>", unsafe_allow_html=True)
 
 # ── KPI Cards ─────────────────────────────────────────────────────────────
 col1, col2, col3, col4 = st.columns(4)
@@ -150,7 +150,7 @@ with col1:
         <div class='metric-val'>${total_spend:,.2f}</div>
         <div class='metric-lbl'>Total Spend Volume</div>
     </div>
-    """, unsafe_allowed_html=True)
+    """, unsafe_allow_html=True)
 
 with col2:
     avg_spend = df_filtered["Purchase"].mean() if not df_filtered.empty else 0
@@ -159,7 +159,7 @@ with col2:
         <div class='metric-val'>${avg_spend:,.2f}</div>
         <div class='metric-lbl'>Average Transaction Spend</div>
     </div>
-    """, unsafe_allowed_html=True)
+    """, unsafe_allow_html=True)
 
 with col3:
     num_tx = len(df_filtered)
@@ -168,7 +168,7 @@ with col3:
         <div class='metric-val'>{num_tx:,}</div>
         <div class='metric-lbl'>Total Transactions</div>
     </div>
-    """, unsafe_allowed_html=True)
+    """, unsafe_allow_html=True)
 
 with col4:
     unique_cust = df_filtered["User_ID"].nunique() if not df_filtered.empty else 0
@@ -177,9 +177,9 @@ with col4:
         <div class='metric-val'>{unique_cust:,}</div>
         <div class='metric-lbl'>Unique Customers</div>
     </div>
-    """, unsafe_allowed_html=True)
+    """, unsafe_allow_html=True)
 
-st.markdown("<br>", unsafe_allowed_html=True)
+st.markdown("<br>", unsafe_allow_html=True)
 
 # Tabs setup
 tab1, tab2, tab3 = st.tabs(["📊 Transaction Insights", "🎲 Central Limit Theorem (CLT) Simulator", "📂 Data Explorer & Strategic Recommendations"])
